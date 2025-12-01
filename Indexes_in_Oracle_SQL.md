@@ -1,7 +1,7 @@
-Indexes are special lookup tables that the database search engine can use to speed up data retrieval. These indexes can be single column or composite index (Multi column).
-In Oracle Database, there are several types of indexes that serve different purposes and can be used to optimize various types of queries. The main types of indexes in Oracle Database are:
+## Indexes are special lookup tables that the database search engine can use to speed up data retrieval. These indexes can be single column or composite index (Multi column).
+## In Oracle Database, there are several types of indexes that serve different purposes and can be used to optimize various types of queries. The main types of indexes in Oracle Database are:
 
-[[[ B-Tree, Bitmap, Joined, Partitioned, Clustered and Non-Clustered  ]]] 
+# [[[ B-Tree, Bitmap, Joined, Partitioned, Clustered and Non-Clustered  ]]] 
 
 1. B-Tree Indexes:(Balanced Tree)These are the most common type of index in Oracle. B-Tree indexes are suitable for equality and range queries and are efficient for columns with high cardinality (many distinct values, such as primary keys). (By default, Oracle Database creates B-tree indexes.)
 
@@ -127,3 +127,4 @@ Example with syntax :-
 • Non-Clustered Index → separate structure pointing to table rows.
 • Non-Clustered Index → The table rows remain unsorted, and the index is a separate structure that just stores sorted keys with pointers to the actual rows.
 ===========================================================================
+
